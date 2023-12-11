@@ -4,6 +4,7 @@ Ik heb geleerd bij het maken van diverse micro interacties met verschillende **U
 * De functie aangeven wanneer die uitgevoerd moet worden ( Bijvoorbeeld bij een dblClick, mouseOver of window.Open )
 * En als laatste het koppelen van de actie (Als de functie uitgevoerd word wat moet er dan gebeuren? Bijvoorbeeld de achtergrondkleur veranderen of een vette animatie?)
 
+Natuurlijk is dit de basis en is er nog veel meer mogelijk op ander manieren maar dit is wat ik van deze opdracht heb geleerd en ik begrijp de code veel beter als voorheen. 
 ***
 
 ## Voorbeeld Button 1 
