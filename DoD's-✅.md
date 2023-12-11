@@ -1,5 +1,3 @@
-***
-
 Deze opdracht is done als:
 
 - [ ] Je hebt minstens tien interactie experimenten in code geïmplementeerd;
