@@ -5,6 +5,8 @@ Ik heb geleerd bij het maken van diverse micro interacties met verschillende **U
 * En als laatste het koppelen van de actie (Als de functie uitgevoerd word wat moet er dan gebeuren? Bijvoorbeeld de achtergrondkleur veranderen of een vette animatie?)
 
 Natuurlijk is dit de basis en is er nog veel meer mogelijk op ander manieren maar dit is wat ik van deze opdracht heb geleerd en ik begrijp de code veel beter als voorheen. 
+
+Naast de stappen die ik hierboven heb beschreven 
 ***
 
 ## Voorbeeld Button 1 
