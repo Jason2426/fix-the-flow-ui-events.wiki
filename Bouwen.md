@@ -6,7 +6,7 @@ Ik heb geleerd bij het maken van diverse micro interacties met verschillende **U
 
 Natuurlijk is dit de basis en is er nog veel meer mogelijk op ander manieren maar dit is wat ik van deze opdracht heb geleerd en ik begrijp de code veel beter als voorheen. 
 
-Naast de stappen die ik hierboven heb beschreven 
+Naast de stappen die ik hierboven heb beschreven...
 ***
 
 ## Voorbeeld Button 1 
