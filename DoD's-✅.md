@@ -1,6 +1,4 @@
-
 ***
-## Definition of done
 
 Deze opdracht is done als:
 
