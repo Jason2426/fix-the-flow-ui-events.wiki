@@ -19,4 +19,6 @@ Je onderzoekt kort welke interactie je nu gaat maken en denkt alvast na over hoe
 
 * [MDN UI Events](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
 
+* [MDN UI Attribute Selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
+
 
