@@ -7,3 +7,5 @@
 ## [Integreren 🛫 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Integreren)
 
 ## [Testen 🧪 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Testen)
+
+## [DoD's] (https://github.com/Jason2426/fix-the-flow-ui-events/wiki/DoD's-%E2%9C%85)
