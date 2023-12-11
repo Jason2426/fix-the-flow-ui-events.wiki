@@ -14,3 +14,9 @@ Op websites zijn veel verschillende vormen van interactie met gebruikers mogelij
 ### Analyseren
 
 Je onderzoekt kort welke interactie je nu gaat maken en denkt alvast na over hoe je dat zou kunnen doen.
+
+### Bronnen 🔗 
+
+* [MDN UI Events](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
+
+
