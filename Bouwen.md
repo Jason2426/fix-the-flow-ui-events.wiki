@@ -1,23 +1,17 @@
-# Buttons ⏸️ 
+## Voorbeeld Button 1 
 
-### Button 1 
+> Bron [UI Double click event](https://developer.mozilla.org/en-US/docs/Web/API/Element/dblclick_event)
 
-> Bron 
+``` javascript
+Javascript 
 
+//Selecteren van het element
+let frontend = document.querySelector('#first')
 
-### Button 2 
+//Functie toevoegen
+frontend.addEventListener("dblclick", function () {
 
-> Bron 
+// Koppelen van een actie
+  frontend.classList.add("changeColor");
+})
 
-### Button 3 
-
-> Bron 
-
-### Button 4 
-
-> Bron 
-
-
-### Button 5 
-
-> Bron 
