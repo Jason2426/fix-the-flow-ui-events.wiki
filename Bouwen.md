@@ -25,8 +25,10 @@ frontend.addEventListener("dblclick", function () {
 // Koppelen van een actie
   frontend.classList.add("changeColor");
 })
+```
 
 ## Wat ik lastig vond / waar ik tegen aan liep ❌ 
+
 
 
 
