@@ -6,4 +6,4 @@
 
 ## [Integreren 🛫 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Integreren)
 
-## [Testen 🧪 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Integreren)
+## [Testen 🧪 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Testen)
