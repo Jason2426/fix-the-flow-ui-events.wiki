@@ -28,6 +28,7 @@ frontend.addEventListener("dblclick", function () {
 ```
 
 ## Wat ik lastig vond / waar ik tegen aan liep ❌ 
+De meer advanced UI events zoals DeviceMotion vond ik lastig en heb ik uiteindelijk niet gedaan omdat ik de uitleg ervan simpelweg niet begreep.
 
 
 
